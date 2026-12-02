@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.RessoClone.Button.Primary" parent="Widget.Material3.Button">
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <style name="Widget.RessoClone.Card.Track" parent="Widget.Material3.Card">
+        <item name="cornerRadius">16dp</item>
+        <item name="elevation">2dp</item>
+    </style>
+</resources>

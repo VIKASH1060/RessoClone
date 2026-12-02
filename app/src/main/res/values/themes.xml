@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App base theme -->
+    <style name="AppTheme" parent="Theme.Material3.DynamicColor.DayNight">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryContainer">#EADDFF</item>
+        <item name="colorSecondary">#3700B3</item>
+        <item name="colorSecondaryContainer">#E8EAF6</item>
+        <item name="colorBackground">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnBackground">#000000</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="colorError">#B00020</item>
+        <item name="colorOnError">#FFFFFF</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorSecondaryVariant">#303F9F</item>
+    </style>
+
+    <!-- Splash screen theme -->
+    <style name="SplashTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentTransitions">true</item>
+    </style>
+
+</resources>
