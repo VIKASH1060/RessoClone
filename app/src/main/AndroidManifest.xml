@@ -161,15 +161,6 @@
             </intent-filter>
         </service>
 
-        <!-- Firebase Messaging -->
-        <service
-            android:name=".player.RessoFirebaseMessagingService"
-            android:exported="false">
-            <intent-filter>
-                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-            </intent-filter>
-        </service>
-
         <!-- Android Auto / Google Play Services for Cars -->
         <meta-data
             android:name="com.google.android.gms.car.application"

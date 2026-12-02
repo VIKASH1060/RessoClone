@@ -15,8 +15,6 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.ressoclone.app.ui.auth.AuthScreen
-import com.ressoclone.app.ui.auth.AuthViewModel
 import com.ressoclone.app.ui.collab.CollabScreen
 import com.ressoclone.app.ui.download.DownloadScreen
 import com.ressoclone.app.ui.home.HomeScreen
@@ -32,7 +30,6 @@ import com.ressoclone.app.ui.settings.SettingsScreen
 import com.ressoclone.app.ui.snippets.SnippetsScreen
 import com.ressoclone.app.ui.social.CommentsScreen
 import com.ressoclone.app.ui.social.SocialScreen
-import com.ressoclone.app.ui.vip.VipScreen
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
@@ -71,15 +68,11 @@ fun AppNavigator(
     deepLinkId: String? = null
 ) {
     val navController = rememberNavController()
-    val authViewModel: AuthViewModel = hiltViewModel()
-
-    val authState by authViewModel.authState.collectAsState()
-
-    val startDestination = if (authState.isAuthenticated) "home" else "auth"
+    val startDestination = "home"
 
     // Handle deep links once the nav graph exists
-    LaunchedEffect(deepLinkDestination, authState.isAuthenticated) {
-        if (deepLinkDestination != null && authState.isAuthenticated) {
+    LaunchedEffect(deepLinkDestination) {
+        if (deepLinkDestination != null) {
             when (deepLinkDestination) {
                 "player" -> navController.navigate("player/$deepLinkId")
                 "podcasts" -> navController.navigate("podcast/$deepLinkId")
@@ -93,17 +86,10 @@ fun AppNavigator(
         navController = navController,
         startDestination = startDestination
     ) {
-        // Auth
-        composable("auth") {
-            AuthScreen(navController = navController)
-        }
-
-        // App screens (require auth)
         composable("home") { HomeScreen(navController = navController) }
         composable("search") { SearchScreen(navController = navController) }
         composable("library") { LibraryScreen(navController = navController) }
         composable("downloads") { DownloadScreen(navController = navController) }
-        composable("vip") { VipScreen(navController = navController) }
         composable("podcasts") { PodcastsScreen(navController = navController) }
         composable("snippets") { SnippetsScreen(navController = navController) }
         composable("social") { SocialScreen(navController = navController) }

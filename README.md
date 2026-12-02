@@ -1,6 +1,6 @@
 # RessoClone
 
-A full-featured Resso-inspired music streaming app built with **Jetpack Compose, Kotlin, Hilt, ExoPlayer, Room, Retrofit, WorkManager, Firebase, Google Play Billing, and Chromecast**.
+A full-featured Resso-inspired music streaming app built with **Jetpack Compose, Kotlin, Hilt, ExoPlayer, Room, Retrofit, WorkManager, and Chromecast**.
 
 ---
 
@@ -53,71 +53,51 @@ A full-featured Resso-inspired music streaming app built with **Jetpack Compose,
 - Playlist row with track count
 - Downloads screen (separate tab content)
 
-### 8. VIP / Premium + Google Play Billing
-- Premium subscription upsell screen
-- Features: Ad-free, Offline downloads, High-quality audio, Unlimited skips, Play on demand
-- **Google Play Billing Library 6.2.1** integration
-- `BillingRepository` + `BillingViewModel` for subscription management
-- Query available subscriptions (monthly/yearly)
-- Launch purchase flow via Google Play
-- Premium status detection (`isPremium()`)
-- Purchase success screen
 
-### 9. Firebase Authentication
-- **Firebase Auth** integration (FirebaseAuth)
-- Anonymous sign-in
-- Google Sign-In (ID token)
-- Facebook Login (access token)
-- Sign out
-- Auth state listener (`AuthState`)
-- `AuthViewModel` for sign-in flows
-- Auth screen with guest/Google/Facebook options
-
-### 10. Firebase Cloud Messaging (FCM)
 - `FirebaseMessagingService` for push notifications
 - `FirebaseInstanceIdService` for token refresh
 - FCM integration ready for remote config and notifications
 
-### 11. Chromecast Integration
+### 8. Chromecast Integration
 - `ChromecastManager` using Cast Framework
 - Cast device discovery and connection
 - Cast tracks to Chromecast-enabled devices
 - Cast button in player screen
 - `RemoteMediaClient` for media control on cast device
 
-### 12. Podcasts
+### 9. Podcasts
 - Podcasts screen with show list
 - Podcast rows with cover art, title, publisher, episode count
 - "Continue Listening" section placeholder
 
-### 13. Snippets (Short-form Video)
+### 10. Snippets (Short-form Video)
 - Snippets screen with vertical video cards
 - Play button overlay on each snippet
 - Placeholder for TikTok-like short music videos
 
-### 14. Social Features
+### 11. Social Features
 - **Social screen**: People to Follow with Follow/Following buttons
 - **Comments screen**: Per-track comments with like button
 - Comment input with post action
 - User profile with follower/following counts
 
-### 15. Settings
+### 12. Settings
 - Profile, Storage, Lock Screen, Explicit Content, Privacy, About
 - Age verification, Region, Language
 - Sync Contacts, Blocked Users
 
-### 16. Networking & DI
+### 13. Networking & DI
 - **Retrofit + Gson** API client with OkHttp logging
 - **Hilt** dependency injection throughout
 - Repository pattern with UseCases (clean architecture)
 - Network security config (cleartext for localhost/dev)
 
-### 17. Local Database
+### 14. Local Database
 - **Room** database with entities: TrackEntity, PlaylistEntity, PlaylistTrackCrossRef
 - DAOs with Flow support for reactive UI
 - Destructive migration on schema change
 
-### 18. UI / Design
+### 15. UI / Design
 - **Jetpack Compose + Material 3** (dynamic color)
 - Light / Dark theme support
 - Resso-style color palette (purple primary, teal accent)
@@ -146,8 +126,6 @@ A full-featured Resso-inspired music streaming app built with **Jetpack Compose,
 | Background work | WorkManager 2.9.0 |
 | Networking | Retrofit 2.9.0 + Gson + OkHttp |
 | Coroutines | kotlinx-coroutines 1.7.3 |
-| Firebase | Auth, Messaging, Instance ID, Analytics, Perf |
-| Billing | Google Play Billing 6.2.1 |
 | Chromecast | Cast Framework 21.4.0 |
 | Compile SDK | 34 (Android 14) |
 | Min SDK | 24 (Android 7.0) |
@@ -192,15 +170,7 @@ app/src/main/java/com/ressoclone/app/
 ### 1. Install Android Studio
 Download from: https://developer.android.com/studio
 
-### 2. Configure Firebase
-1. Go to https://console.firebase.google.com/
-2. Create a new project
-3. Add an Android app with package name `com.ressoclone.app`
-4. Download `google-services.json` and replace `app/google-services.json`
-5. Enable Authentication (Anonymous, Google, Facebook) in Firebase Console
-6. Add your SHA-1 certificate fingerprint to Firebase project settings
-
-### 3. Configure Google Play Billing
+### 2. Configure Genius API (Lyrics)
 1. Go to https://play.google.com/console/
 2. Create an app and set up in-app products/subscriptions
 3. Create subscription SKUs: `resso_vip_monthly`, `resso_vip_yearly`

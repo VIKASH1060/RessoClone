@@ -90,7 +90,7 @@ class MusicRepositoryImpl @Inject constructor(
     }
 
     override fun getCurrentUser(): Flow<User?> = flow {
-        emit(User(id = "user_1", displayName = "You", isPremium = false))
+        emit(User(id = "user_1", displayName = "You"))
     }
 
     override fun followUser(userId: String): Flow<Unit> = flow { emit(Unit) }

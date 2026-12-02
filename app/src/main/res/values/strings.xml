@@ -7,7 +7,6 @@
     <string name="tab_home">For You</string>
     <string name="tab_search">Search</string>
     <string name="tab_library">Library</string>
-    <string name="tab_vip">Premium</string>
     <string name="tab_settings">Settings</string>
 
     <!-- Player -->
@@ -47,16 +46,6 @@
     <string name="library_empty_playlists">No playlists yet</string>
     <string name="library_empty_downloads">No downloads yet</string>
 
-    <!-- VIP / Premium -->
-    <string name="vip_title">Premium</string>
-    <string name="vip_subscribe">Subscribe to Premium</string>
-    <string name="vip_ad_free">Ad-free listening</string>
-    <string name="vip_offline">Offline downloads</string>
-    <string name="vip_high_quality">High-quality audio</string>
-    <string name="vip_unlimited_skips">Unlimited skips</string>
-    <string name="vip_manage_subscription">Manage Subscription</string>
-    <string name="vip_family_plan">Family Plan</string>
-    <string name="vip_payment_success">Payment Successful</string>
 
     <!-- Podcasts -->
     <string name="podcast_title">Podcasts</string>
@@ -119,8 +108,6 @@
     <string name="delete">Delete</string>
     <string name="share_to">Share to</string>
     <string name="copy_link">Copy Link</string>
-
-    <!-- Lock Screen -->
     <string name="lock_screen">Lock Screen</string>
     <string name="lock_screen_play">Play</string>
     <string name="lock_screen_pause">Pause</string>

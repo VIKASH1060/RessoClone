@@ -5,8 +5,6 @@ import androidx.room.Room
 import com.ressoclone.app.data.local.AppDatabase
 import com.ressoclone.app.data.local.PlaylistDao
 import com.ressoclone.app.data.local.TrackDao
-import com.ressoclone.app.data.repository.BillingRepository
-import com.ressoclone.app.data.repository.BillingRepositoryImpl
 import com.ressoclone.app.data.repository.LyricsRepository
 import com.ressoclone.app.data.repository.LyricsRepositoryImpl
 import com.ressoclone.app.data.repository.MusicRepository
@@ -37,9 +35,6 @@ abstract class RepositoryModule {
 
     @Binds
     abstract fun bindLyricsRepository(impl: LyricsRepositoryImpl): LyricsRepository
-
-    @Binds
-    abstract fun bindBillingRepository(impl: BillingRepositoryImpl): BillingRepository
 
     @Binds
     abstract fun bindIMRepository(impl: IMRepositoryImpl): IMRepository

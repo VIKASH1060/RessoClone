@@ -9,7 +9,6 @@ data class User(
     val bio: String? = null,
     val followersCount: Int = 0,
     val followingCount: Int = 0,
-    val isPremium: Boolean = false,
     val isFollowing: Boolean = false,
     val blocked: Boolean = false
 )
